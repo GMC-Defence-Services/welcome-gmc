@@ -256,6 +256,14 @@
             margin-bottom: 14px;
         }
 
+        .kpi-row.single-center {
+            grid-template-columns: 1fr;
+        }
+
+        .kpi-row.single-center .kpi-box {
+            text-align: center;
+        }
+
         .kpi-box {
             background-color: var(--gmc-anthracite);
             color: var(--gmc-white);
@@ -1040,12 +1048,8 @@
 
             <!-- SOTTO-PANNELLO 2: RIMBORSI SPESE 2026 -->
             <div id="trasferta-rimborsi" class="sub-panel">
-                <!-- KPI Regole Auree Rimborsi -->
-                <div class="kpi-row">
-                    <div class="kpi-box">
-                        <div class="kpi-value">€ 15,00</div>
-                        <div class="kpi-label">Massimale autorizzato a pasto (salvo diversa deroga scritta)</div>
-                    </div>
+                <!-- KPI Regola Aurea Rimborsi (Centrato) -->
+                <div class="kpi-row single-center">
                     <div class="kpi-box">
                         <div class="kpi-value">NO CONTANTI</div>
                         <div class="kpi-label">Obbligo esclusivo di pagamento tracciabile (Carta / POS / App)</div>
