@@ -17,7 +17,7 @@
     <meta property="og:site_name" content="GMC Defence Services S.r.l.">
     <meta property="og:url" content="https://gmc-defence-services.github.io/welcome-gmc/">
     <meta property="og:title" content="GMC Defence | Welcome Pack & Regolamento Operatori">
-    <meta property="og:description" content="Vademecum di inserimento, regolamento operativo, dress code e disposizioni rimborsi trasferta.">
+    <meta property="og:description" content="Vademecum di inserimento, regolamento operativo, dress code e disposizioni rimborsi spese.">
     <meta property="og:image" content="https://gmc-defence-services.github.io/welcome-gmc/gmc_crest_light.png">
     <meta property="og:image:type" content="image/png">
     <meta name="twitter:card" content="summary">
@@ -410,10 +410,6 @@
             gap: 4px;
         }
 
-        .segment-control.two-cols {
-            grid-template-columns: 1fr 1fr;
-        }
-
         .segment-btn {
             border: none;
             background: transparent;
@@ -492,98 +488,6 @@
             padding: 2px 7px;
             border-radius: 3px;
             margin-left: 4px;
-        }
-
-        /* CHECKLIST TRASFERTA */
-        .progress-container {
-            background-color: var(--gmc-white);
-            border: 1px solid var(--gmc-border);
-            border-radius: var(--radius);
-            padding: 14px 16px;
-            margin-bottom: 14px;
-        }
-
-        .progress-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 8px;
-            font-family: var(--font-header);
-            font-size: 0.82rem;
-            font-weight: 700;
-            text-transform: uppercase;
-        }
-
-        .progress-bar-bg {
-            width: 100%;
-            height: 8px;
-            background-color: #e6e6e6;
-            border-radius: 4px;
-            overflow: hidden;
-        }
-
-        .progress-bar-fill {
-            height: 100%;
-            width: 0%;
-            background-color: var(--gmc-red);
-            transition: width 0.25s ease;
-        }
-
-        .checklist-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 12px;
-            padding: 11px 0;
-            border-bottom: 1px solid var(--gmc-border);
-            cursor: pointer;
-            user-select: none;
-        }
-
-        .checklist-item:last-child {
-            border-bottom: none;
-        }
-
-        .checklist-item input[type="checkbox"] {
-            appearance: none;
-            -webkit-appearance: none;
-            width: 20px;
-            height: 20px;
-            min-width: 20px;
-            border: 2px solid var(--gmc-anthracite);
-            border-radius: 4px;
-            margin-top: 2px;
-            display: grid;
-            place-content: center;
-            cursor: pointer;
-        }
-
-        .checklist-item input[type="checkbox"]:checked {
-            background-color: var(--gmc-red);
-            border-color: var(--gmc-red);
-        }
-
-        .checklist-item input[type="checkbox"]:checked::before {
-            content: "✓";
-            color: white;
-            font-size: 0.85rem;
-            font-weight: bold;
-        }
-
-        .checklist-item.checked .item-text {
-            text-decoration: line-through;
-            color: var(--gmc-text-muted);
-        }
-
-        .item-text {
-            font-size: 0.9rem;
-            line-height: 1.4;
-        }
-
-        .item-note {
-            display: block;
-            font-size: 0.78rem;
-            color: var(--gmc-text-muted);
-            margin-top: 2px;
         }
 
         /* BOTTONI AZIONE */
@@ -710,7 +614,7 @@
             </div>
             <div class="iso-badge">ISO 9001</div>
         </div>
-        <div class="header-claim">Your Strategic Risk Partner</div>
+        <div class="header-claim">Your Strategic Security Partner</div>
     </header>
 
     <main>
@@ -756,7 +660,7 @@
                     <li><strong>Documentazione Preliminare:</strong> Prima dell'inizio del primo turno è obbligatoria la sottoscrizione del Regolamento Operativo, dell'accordo di riservatezza (NDA) e la consegna dei documenti amministrativi.</li>
                     <li><strong>Affiancamento sul Campo:</strong> Ogni nuovo operatore inizia il percorso in affiancamento a un collega esperto per apprendere le dinamiche operative e gli standard aziendali.</li>
                     <li><strong>Formazione Continuativa:</strong> Supporto costante tramite i canali formativi aziendali e i programmi della <em>GMC Training Academy</em>.</li>
-                    <li><strong>Linguaggio Istituzionale:</strong> Nei contesti di ospitalità d'élite ed eventi, rivolgersi agli utenti esclusivamente come <strong>"Ospiti"</strong> (evitando il termine "clienti") e utilizzare sempre i titoli formali.</li>
+                    <li><strong>Linguaggio Istituzionale:</strong> Rivolgersi sempre alle persone utilizzando i titoli formali e mantenendo un tono professionale, cortese e distaccato, evitando ogni forma di confidenza eccessiva.</li>
                 </ul>
             </div>
         </section>
@@ -959,150 +863,66 @@
         </section>
 
         <!-- ==========================================
-             TAB 4: TRASFERTA (CHECKLIST + RIMBORSI)
+             TAB 4: RIMBORSI SPESE
              ========================================== -->
         <section id="tab-trasferta" class="tab-section">
-            <h1 class="section-title">Trasferta & Rimborsi</h1>
-            <p class="section-subtitle">Preparazione bagaglio e disposizioni amministrative spese</p>
+            <h1 class="section-title">Rimborsi Spese</h1>
+            <p class="section-subtitle">Disposizioni amministrative e dati di fatturazione</p>
 
-            <!-- Sotto-navigazione Trasferta -->
-            <div class="segment-control two-cols" id="trasferta-segments">
-                <button class="segment-btn active" onclick="switchSubPanel('trasferta', 'checklist', this)">Checklist Borsa</button>
-                <button class="segment-btn" onclick="switchSubPanel('trasferta', 'rimborsi', this)">Rimborsi Spese</button>
+            <!-- KPI Regola Aurea Rimborsi (Centrato) -->
+            <div class="kpi-row single-center">
+                <div class="kpi-box">
+                    <div class="kpi-value">NO CONTANTI</div>
+                    <div class="kpi-label">Obbligo esclusivo di pagamento tracciabile (Carta / POS / App)</div>
+                </div>
             </div>
 
-            <!-- SOTTO-PANNELLO 1: CHECKLIST BORSA -->
-            <div id="trasferta-checklist" class="sub-panel active">
-                <div class="progress-container">
-                    <div class="progress-header">
-                        <span>Preparazione Borsa</span>
-                        <span id="progress-text">0 / 9 completati</span>
-                    </div>
-                    <div class="progress-bar-bg">
-                        <div id="progress-fill" class="progress-bar-fill"></div>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <h3>1. Biancheria & Alloggio</h3>
-                    <p style="font-size: 0.8rem; color: var(--gmc-text-muted); margin-bottom: 8px;">Gli alloggi aziendali prevedono generalmente camere doppie organizzate su turni opposti per garantire il riposo. Ogni operatore dispone di letto, comodino e armadio.</p>
-                    
-                    <label class="checklist-item">
-                        <input type="checkbox" data-id="item-1">
-                        <span class="item-text">Set completo lenzuola (sopra, sotto con angoli)
-                            <span class="item-note">Obbligatorio per l'utilizzo dei posti letto in foresteria</span>
-                        </span>
-                    </label>
-                    <label class="checklist-item">
-                        <input type="checkbox" data-id="item-2">
-                        <span class="item-text">Cuscino e federa personale
-                            <span class="item-note">Consigliato per comfort e igiene personale</span>
-                        </span>
-                    </label>
-                    <label class="checklist-item">
-                        <input type="checkbox" data-id="item-3">
-                        <span class="item-text">Coperta o piumino leggero (in base alla stagione)</span>
-                    </label>
-                    <label class="checklist-item">
-                        <input type="checkbox" data-id="item-4">
-                        <span class="item-text">Set asciugamani (viso, ospite, telo doccia) e ciabatte</span>
-                    </label>
-                </div>
-
-                <div class="card">
-                    <h3>2. Divisa, Documenti & Dotazioni</h3>
-                    <label class="checklist-item">
-                        <input type="checkbox" data-id="item-5">
-                        <span class="item-text">Documenti personali in corso di validità e Patente B</span>
-                    </label>
-                    <label class="checklist-item">
-                        <input type="checkbox" data-id="item-6">
-                        <span class="item-text">Ricambi completi per la tenuta richiesta (Formale / Kombat)
-                            <span class="item-note">Includere camicie bianche o polo di scorta per turni consecutivi</span>
-                        </span>
-                    </label>
-                    <label class="checklist-item">
-                        <input type="checkbox" data-id="item-7">
-                        <span class="item-text">Calzature nere di servizio + calze nere idonee</span>
-                    </label>
-                    <label class="checklist-item">
-                        <input type="checkbox" data-id="item-8">
-                        <span class="item-text">Caricabatterie smartphone e Powerbank carica</span>
-                    </label>
-                    <label class="checklist-item">
-                        <input type="checkbox" data-id="item-9">
-                        <span class="item-text">Beauty case completo per igiene personale</span>
-                    </label>
-                </div>
-
-                <div class="card card-highlight">
-                    <h3>Note Logistiche Alloggi</h3>
-                    <ul class="op-list">
-                        <li><strong>Cucina & Spesa:</strong> Le foresterie sono dotate di cucina attrezzata con pentole e padelle in condivisione (è comunque possibile portare utensili personali).</li>
-                        <li><strong>Rispetto del Riposo:</strong> Nelle camere condivise su turni alternati è tassativo mantenere il massimo silenzio al rientro o all'uscita dal turno.</li>
-                    </ul>
-                </div>
-
-                <button class="btn btn-outline" onclick="resetChecklist()">Azzera Checklist</button>
+            <div class="card card-highlight">
+                <h3>Principi Obbligatori</h3>
+                <ul class="op-list">
+                    <li><strong>Autorizzazione Preventiva:</strong> Tutte le spese devono essere espressamente autorizzate in via preventiva dal Responsabile del Servizio sul gruppo operativo di riferimento.</li>
+                    <li><strong>Divieto Assoluto Contanti:</strong> I pagamenti in contanti comportano l'impossibilità automatica di ricevere il rimborso.</li>
+                    <li><strong>Esclusione Colazioni:</strong> Le colazioni non rientrano mai tra le spese rimborsabili.</li>
+                </ul>
             </div>
 
-            <!-- SOTTO-PANNELLO 2: RIMBORSI SPESE 2026 -->
-            <div id="trasferta-rimborsi" class="sub-panel">
-                <!-- KPI Regola Aurea Rimborsi (Centrato) -->
-                <div class="kpi-row single-center">
-                    <div class="kpi-box">
-                        <div class="kpi-value">NO CONTANTI</div>
-                        <div class="kpi-label">Obbligo esclusivo di pagamento tracciabile (Carta / POS / App)</div>
-                    </div>
+            <div class="card">
+                <h3>Documentazione per Categoria</h3>
+                
+                <div class="spec-row">
+                    <span class="spec-label">A. Pranzi e Cene (Max € 15,00 / pasto)</span>
+                    <span class="spec-value">Obbligo di <strong>unica fattura elettronica</strong> intestata a GMC Defence Services S.r.l. per ciascun pasto + <strong>ricevuta POS</strong> in originale.</span>
                 </div>
+                <div class="spec-row">
+                    <span class="spec-label">B. Trasporti (Treni, Bus, Taxi, Traghetti, Aerei)</span>
+                    <span class="spec-value">Biglietti o ricevute fiscali <strong>in originale</strong> + prova di pagamento tracciabile (<strong>ricevuta POS / carta</strong>).</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">C. Carburante e Acquisti Autorizzati</span>
+                    <span class="spec-value">Obbligo di <strong>fattura intestata</strong> rilasciata dal gestore/esercente + <strong>ricevuta POS</strong>.</span>
+                </div>
+            </div>
 
-                <div class="card card-highlight">
-                    <h3>Principi Obbligatori</h3>
-                    <ul class="op-list">
-                        <li><strong>Autorizzazione Preventiva:</strong> Tutte le spese devono essere espressamente autorizzate in via preventiva dal Responsabile del Servizio sul gruppo operativo di riferimento.</li>
-                        <li><strong>Divieto Assoluto Contanti:</strong> I pagamenti in contanti comportano l'impossibilità automatica di ricevere il rimborso.</li>
-                        <li><strong>Esclusione Colazioni:</strong> Le colazioni non rientrano mai tra le spese rimborsabili.</li>
-                    </ul>
+            <!-- Box Dati Fatturazione con Copia Rapida e Codice SDI -->
+            <div class="card card-dark">
+                <h3>Dati Fatturazione Elettronica</h3>
+                <p style="font-size: 0.8rem; color: #cccccc;">Da mostrare o inviare all'esercente prima dell'emissione della fattura:</p>
+                <div class="invoice-box" id="invoice-data-text">
+                    <strong>GMC DEFENCE SERVICES S.R.L.</strong><br>
+                    Via delle Vigne Nuove, 32 – 00139 Roma (RM)<br>
+                    P.IVA / C.F.: <strong>13267341009</strong><br>
+                    Codice Destinatario SDI: <span class="sdi-pill">KRRH6B9</span>
                 </div>
+                <button class="btn btn-primary" id="copy-invoice-btn" onclick="copyInvoiceData()">Copia Dati Fattura & SDI</button>
+            </div>
 
-                <div class="card">
-                    <h3>Documentazione per Categoria</h3>
-                    
-                    <div class="spec-row">
-                        <span class="spec-label">A. Pranzi e Cene (Max € 15,00 / pasto)</span>
-                        <span class="spec-value">Obbligo di <strong>unica fattura elettronica</strong> intestata a GMC Defence Services S.r.l. per ciascun pasto + <strong>ricevuta POS</strong> in originale.</span>
-                    </div>
-                    <div class="spec-row">
-                        <span class="spec-label">B. Trasporti (Treni, Bus, Taxi, Traghetti, Aerei)</span>
-                        <span class="spec-value">Biglietti o ricevute fiscali <strong>in originale</strong> + prova di pagamento tracciabile (<strong>ricevuta POS / carta</strong>).</span>
-                    </div>
-                    <div class="spec-row">
-                        <span class="spec-label">C. Carburante e Acquisti Autorizzati</span>
-                        <span class="spec-value">Obbligo di <strong>fattura intestata</strong> rilasciata dal gestore/esercente + <strong>ricevuta POS</strong>.</span>
-                    </div>
-                </div>
-
-                <!-- Box Dati Fatturazione con Copia Rapida e Codice SDI -->
-                <div class="card card-dark">
-                    <h3>Dati Fatturazione Elettronica</h3>
-                    <p style="font-size: 0.8rem; color: #cccccc;">Da mostrare o inviare all'esercente prima dell'emissione della fattura:</p>
-                    <div class="invoice-box" id="invoice-data-text">
-                        <strong>GMC DEFENCE SERVICES S.R.L.</strong><br>
-                        Via delle Vigne Nuove, 32 – 00139 Roma (RM)<br>
-                        P.IVA / C.F.: <strong>13267341009</strong><br>
-                        Codice Destinatario SDI: <span class="sdi-pill">KRRH6B9</span>
-                    </div>
-                    <button class="btn btn-primary" id="copy-invoice-btn" onclick="copyInvoiceData()">Copia Dati Fattura & SDI</button>
-                </div>
-
-                <div class="card">
-                    <h3>Consegna a Fine Missione</h3>
-                    <ul class="op-list">
-                        <li><strong>Originali Integri:</strong> Consegnare tutti i giustificativi in originale (fatture, biglietti, ricevute POS). Documenti scoloriti, deteriorati o illeggibili saranno rifiutati.</li>
-                        <li><strong>Modulo Nota Spese:</strong> Compilare il modulo indicando per ogni voce: <em>Data, Esercente, Tipologia spesa e Importo</em>.</li>
-                        <li><strong>Orari Consegna Sede:</strong> Preavvisare il responsabile e consegnare presso la sede di <strong>Via delle Vigne Nuove 32, Roma</strong> (dal Lunedì al Venerdì, ore <strong>09:00 – 14:00</strong>).</li>
-                    </ul>
-                </div>
+            <div class="card">
+                <h3>Consegna a Fine Missione</h3>
+                <ul class="op-list">
+                    <li><strong>Originali Integri:</strong> Consegnare tutti i giustificativi in originale (fatture, biglietti, ricevute POS). Documenti scoloriti, deteriorati o illeggibili saranno rifiutati.</li>
+                    <li><strong>Modulo Nota Spese:</strong> Compilare il modulo indicando per ogni voce: <em>Data, Esercente, Tipologia spesa e Importo</em>.</li>
+                    <li><strong>Orari Consegna Sede:</strong> Preavvisare il responsabile e consegnare presso la sede di <strong>Via delle Vigne Nuove 32, Roma</strong> (dal Lunedì al Venerdì, ore <strong>09:00 – 14:00</strong>).</li>
+                </ul>
             </div>
         </section>
 
@@ -1146,7 +966,7 @@
                 <h3>Risorse Aziendali</h3>
                 <ul class="op-list">
                     <li><strong>Sito Istituzionale:</strong> <a href="https://www.gmcdefence.net" target="_blank" rel="noopener" style="color: var(--gmc-red); font-weight: 600;">www.gmcdefence.net</a></li>
-                    <li><strong>Convocazioni & Turni:</strong> Fare sempre riferimento alle comunicazioni ufficiali ricevute dal Coordinamento Operativo prima di ogni trasferta.</li>
+                    <li><strong>Convocazioni & Turni:</strong> Fare sempre riferimento alle comunicazioni ufficiali ricevute dal Coordinamento Operativo.</li>
                 </ul>
             </div>
 
@@ -1178,7 +998,7 @@
         </button>
         <button class="nav-item" onclick="switchTab('trasferta', this)">
             <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-            <span>Trasferta</span>
+            <span>Rimborsi</span>
         </button>
         <button class="nav-item" onclick="switchTab('contatti', this)">
             <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -1203,7 +1023,7 @@
             item.classList.toggle('open');
         }
 
-        // Navigazione Sotto-Pannelli (Dress Code e Trasferta)
+        // Navigazione Sotto-Pannelli (Dress Code)
         function switchSubPanel(groupPrefix, panelId, btnElement) {
             const container = btnElement.closest('.tab-section');
             container.querySelectorAll('.sub-panel').forEach(panel => panel.classList.remove('active'));
@@ -1234,63 +1054,6 @@
                 setTimeout(() => { btn.textContent = "Copia Dati Fattura & SDI"; }, 2200);
             }
         }
-
-        // Gestione Checklist con salvataggio locale (localStorage)
-        const checkboxes = document.querySelectorAll('.checklist-item input[type="checkbox"]');
-        const STORAGE_KEY = 'gmc_welcome_checklist_v3';
-
-        function loadChecklist() {
-            const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-            checkboxes.forEach(cb => {
-                const id = cb.getAttribute('data-id');
-                if (saved[id]) {
-                    cb.checked = true;
-                    cb.closest('.checklist-item').classList.add('checked');
-                }
-            });
-            updateProgress();
-        }
-
-        function updateProgress() {
-            const total = checkboxes.length;
-            const checkedCount = Array.from(checkboxes).filter(cb => cb.checked).length;
-            const percentage = Math.round((checkedCount / total) * 100);
-            
-            document.getElementById('progress-text').textContent = `${checkedCount} / ${total} completati`;
-            document.getElementById('progress-fill').style.width = `${percentage}%`;
-        }
-
-        function saveChecklist() {
-            const state = {};
-            checkboxes.forEach(cb => {
-                state[cb.getAttribute('data-id')] = cb.checked;
-            });
-            localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-            updateProgress();
-        }
-
-        checkboxes.forEach(cb => {
-            cb.addEventListener('change', function() {
-                if (this.checked) {
-                    this.closest('.checklist-item').classList.add('checked');
-                } else {
-                    this.closest('.checklist-item').classList.remove('checked');
-                }
-                saveChecklist();
-            });
-        });
-
-        function resetChecklist() {
-            checkboxes.forEach(cb => {
-                cb.checked = false;
-                cb.closest('.checklist-item').classList.remove('checked');
-            });
-            localStorage.removeItem(STORAGE_KEY);
-            updateProgress();
-        }
-
-        // Inizializzazione al caricamento
-        document.addEventListener('DOMContentLoaded', loadChecklist);
     </script>
 </body>
 </html>
