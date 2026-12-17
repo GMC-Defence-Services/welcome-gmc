@@ -82,36 +82,22 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 12px;
         }
 
-        .logo-lockup {
-            display: flex;
+        .brand-logo-link {
+            display: inline-flex;
             align-items: center;
-            gap: 10px;
+            text-decoration: none;
+            max-width: 210px;
         }
 
-        .logo-slash {
-            width: 6px;
-            height: 28px;
-            background-color: var(--gmc-red);
-            transform: skewX(-18deg);
-            display: inline-block;
-        }
-
-        .logo-text {
-            font-family: var(--font-logo);
-            font-size: 1.15rem;
-            letter-spacing: 2px;
-            font-weight: 700;
-            line-height: 1.1;
-        }
-
-        .logo-text span {
+        .header-logo {
             display: block;
-            font-size: 0.62rem;
-            letter-spacing: 3.5px;
-            color: #cccccc;
-            margin-top: 2px;
+            height: 34px;
+            width: auto;
+            max-width: 100%;
+            object-fit: contain;
         }
 
         .iso-badge {
@@ -124,6 +110,7 @@
             border: 1px solid rgba(255,255,255,0.25);
             border-radius: 3px;
             color: #e0e0e0;
+            flex-shrink: 0;
         }
 
         .header-claim {
@@ -605,13 +592,9 @@
     <!-- HEADER UFFICIALE GMC DEFENCE -->
     <header>
         <div class="brand-top">
-            <div class="logo-lockup">
-                <span class="logo-slash"></span>
-                <div class="logo-text">
-                    GMC
-                    <span>DEFENCE</span>
-                </div>
-            </div>
+            <a href="#benvenuto" class="brand-logo-link" aria-label="GMC Defence">
+                <img src="./assets/gmc_standard_dark.png" alt="GMC Defence" class="header-logo">
+            </a>
             <div class="iso-badge">ISO 9001</div>
         </div>
         <div class="header-claim">Your Strategic Security Partner</div>
